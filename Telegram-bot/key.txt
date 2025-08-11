@@ -1,0 +1,3 @@
+API_ID = "25611039"  # Replace with your API ID
+API_HASH = "dd43fa18a966b95985370d3be5780b52"  # Replace with your API Hash
+BOT_TOKEN = "8175023301:AAFn3bqEldJUtsJ_8GLLyt2wQtQqOauwD7k"  # Replace with your Bot Token

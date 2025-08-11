@@ -1,0 +1,10 @@
+QUICKNODE_URL = "https://winter-weathered-butterfly.solana-mainnet.quiknode.pro/b2e77026687036231c837ceff9862dfe5530d05f"
+TELEGRAM_TOKEN = "8037015650:AAGnsYR9-SBfL0iR182_SQaicB44kkrwE00"
+
+TELEGRAM_BOT_TOKEN = os.getenv("8037015650:AAGnsYR9-SBfL0iR182_SQaicB44kkrwE00")
+TELEGRAM_CHAT_ID = os.getenv("6588583809")
+RPC_ENDPOINT = os.getenv("https://winter-weathered-butterfly.solana-mainnet.quiknode.pro/b2e77026687036231c837ceff9862dfe5530d05f")
+
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8037015650:AAGnsYR9-SBfL0iR182_SQaicB44kkrwE00")
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "6588583809")
+RPC_ENDPOINT = os.getenv("SOLANA_RPC_ENDPOINT", "https://winter-weathered-butterfly.solana-mainnet.quiknode.pro/b2e77026687036231c837ceff9862dfe5530d05f")
